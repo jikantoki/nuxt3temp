@@ -1,6 +1,10 @@
 <template lang="pug">
 .index-page
   .wrap
+    //- [COIN] ここからコイン表示（コメントアウトで無効化）
+    CoinPanel
+    v-btn(text @click="$router.push('/coin')") コインページへ
+    //- [COIN] ここまで
     v-card.content(elevation="4")
       .text-h1
         span NuxTemp {{ PackageJson.version }}
